@@ -1,3 +1,4 @@
+// 
 (() => {
     const inicio = new Date();
     inicio.setDate(inicio.getDate() - inicio.getDay());

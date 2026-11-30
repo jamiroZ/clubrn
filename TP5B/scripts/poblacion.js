@@ -6,6 +6,7 @@ db.Persona.insertMany([
     telefono: "2995000001",
     fechaNacimiento: new Date("1995-03-10T00:00:00Z"),
     tipos: ["socio", "profesor"],
+    esFederado: false,
     fechaIngreso: new Date("2016-03-10T00:00:00Z"),
     usuario: {
       nombreUsuario: "DNI30000001",
@@ -31,6 +32,7 @@ db.Persona.insertMany([
     telefono: "2995000002",
     fechaNacimiento: new Date("1998-08-01T00:00:00Z"),
     tipos: ["socio"],
+    esFederado: false,
     usuario: {
       nombreUsuario: "DNI30000002",
       roles: [
@@ -75,6 +77,7 @@ db.Persona.insertMany([
     telefono: "2995000004",
     fechaNacimiento: new Date("2003-01-30T00:00:00Z"),
     tipos: ["socio"],
+    esFederado: false,
     usuario: {
       nombreUsuario: "DNI30000004",
       roles: [
@@ -99,6 +102,7 @@ db.Persona.insertMany([
     telefono: "2995000007",
     fechaNacimiento: new Date("1997-04-15T00:00:00Z"),
     tipos: ["socio"],
+    esFederado: false,
     usuario: {
       nombreUsuario: "CI30000007",
       roles: [
@@ -116,6 +120,7 @@ db.Persona.insertMany([
     telefono: "2995000008",
     fechaNacimiento: new Date("2005-06-01T00:00:00Z"),
     tipos: ["socio"],
+    esFederado: false,
     usuario: {
       nombreUsuario: "PASAPORTE30000008",
       roles: [
