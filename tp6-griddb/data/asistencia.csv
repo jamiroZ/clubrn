@@ -1,0 +1,10 @@
+fecha_hora,tipo_dni,nro_dni,disciplina,categoria,estado_asistencia
+2026-08-03T20:00:00Z,DNI,30000005,Voley,Infantiles,Presente
+2026-08-04T23:00:00Z,DNI,30000001,Voley,Adultos,Presente
+2026-08-04T23:00:00Z,DNI,30000004,Voley,Adultos,Ausente
+2026-08-04T23:00:00Z,CI,30000007,Voley,Adultos,Presente
+2026-08-04T23:00:00Z,DNI,30000010,Voley,Adultos,Ausente justificado
+2026-08-05T21:30:00Z,DNI,30000006,Handball,Juveniles,Presente
+2026-08-06T23:00:00Z,DNI,30000002,Handball,Adultos,Presente
+2026-08-06T23:00:00Z,PASAPORTE,30000008,Handball,Adultos,Ausente
+2026-08-06T23:00:00Z,CI,30000007,Handball,Adultos,Presente
