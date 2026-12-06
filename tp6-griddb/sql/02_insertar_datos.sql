@@ -1,3 +1,5 @@
+
+
 -- GENERADO por tools/generar_inserts.py desde data/*.csv. No editar a mano.
 insert into socio values ('DNI', '30000001', 'Martin', 'Sosa', TIMESTAMP('1990-03-15T00:00:00Z'), true, true, TIMESTAMP('2016-03-10T00:00:00Z'), 0, 'Activo', 'Voley');
 insert into socio values ('DNI', '30000002', 'Laura', 'Fernandez', TIMESTAMP('1988-07-22T00:00:00Z'), false, true, TIMESTAMP('2018-08-01T00:00:00Z'), 1, 'Becado', 'Handball');
@@ -9,6 +11,8 @@ insert into socio values ('PASAPORTE', '30000008', 'Marina', 'Duarte', TIMESTAMP
 insert into socio values ('DNI', '30000010', 'Pablo', 'Ledesma', TIMESTAMP('1995-08-08T00:00:00Z'), false, true, TIMESTAMP('2022-09-12T00:00:00Z'), 3, 'Activo', 'Voley');
 insert into socio values ('DNI', '30000011', 'Nicolas', 'Ibarra', TIMESTAMP('1997-12-03T00:00:00Z'), false, false, TIMESTAMP('2026-08-20T00:00:00Z'), 0, 'Socio potencial', NULL);
 select count(*) from socio;
+
+
 insert into asistencia values (TIMESTAMP('2026-08-03T20:00:00Z'), 'DNI', '30000005', 'Voley', 'Infantiles', 'Presente');
 insert into asistencia values (TIMESTAMP('2026-08-04T23:00:00Z'), 'DNI', '30000001', 'Voley', 'Adultos', 'Presente');
 insert into asistencia values (TIMESTAMP('2026-08-04T23:00:00Z'), 'DNI', '30000004', 'Voley', 'Adultos', 'Ausente');

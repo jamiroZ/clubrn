@@ -1,0 +1,31 @@
+
+CREATE TABLE persona (
+    tipo_dni         STRING,
+    nro_dni          STRING,
+    nombre           STRING NOT NULL,
+    apellido         STRING NOT NULL,
+    telefono         STRING,
+    fecha_nacimiento TIMESTAMP NOT NULL,
+    mail             STRING NOT NULL,
+    PRIMARY KEY (tipo_dni, nro_dni)
+);
+
+CREATE TABLE socio (
+    tipo_dni               STRING,
+    nro_dni                STRING,
+    es_federado            BOOL NOT NULL DEFAULT FALSE,
+    ddj_salud              BOOL NOT NULL DEFAULT FALSE,
+    fecha_inscripcion_club TIMESTAMP NOT NULL,
+    ausencias_consecutivas SHORT NOT NULL DEFAULT 0,
+    PRIMARY KEY (tipo_dni, nro_dni)
+);
+
+CREATE TABLE cuota (
+    fecha          TIMESTAMP PRIMARY KEY,
+    id_cuota       INTEGER,
+    monto_centavos LONG NOT NULL,
+    estado_de_pago STRING NOT NULL,
+    periodo        STRING NOT NULL,
+    tipo_dni       STRING NOT NULL,
+    nro_dni        STRING NOT NULL
+) USING TIMESERIES;
