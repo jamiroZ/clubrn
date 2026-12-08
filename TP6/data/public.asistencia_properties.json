@@ -1,0 +1,54 @@
+{
+  "version": "4.0.0",
+  "container": "asistencia",
+  "containerFile": "public.asistencia.csv",
+  "containerFileType": "csv",
+  "containerType": "COLLECTION",
+  "columnSet": [
+    {
+      "columnName": "fecha_hora",
+      "type": "TIMESTAMP",
+      "notNull": true
+    },
+    {
+      "columnName": "tipo_dni",
+      "type": "STRING",
+      "notNull": true
+    },
+    {
+      "columnName": "nro_dni",
+      "type": "STRING",
+      "notNull": true
+    },
+    {
+      "columnName": "disciplina",
+      "type": "STRING",
+      "notNull": true
+    },
+    {
+      "columnName": "categoria",
+      "type": "STRING",
+      "notNull": true
+    },
+    {
+      "columnName": "estado_asistencia",
+      "type": "STRING",
+      "notNull": true
+    }
+  ],
+  "rowKeySet": [
+    "fecha_hora",
+    "tipo_dni",
+    "nro_dni"
+  ],
+  "indexSet": [
+    {
+      "columnNames": [
+        "estado_asistencia"
+      ],
+      "type": "TREE",
+      "indexName": "idx_asistencia_estado"
+    }
+  ]
+}
+

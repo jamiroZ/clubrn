@@ -1,6 +1,7 @@
 services:
   griddb:
-    image: griddb/griddb:5.6.0-jammy
+    build: .
+    image: griddb-club:5.6.0-import
     container_name: griddb_server
     environment:
       GRIDDB_CLUSTER_NAME: dockerGridDB
@@ -8,6 +9,9 @@ services:
       NOTIFICATION_MEMBER: 1
     volumes:
       - griddb_data:/var/lib/gridstore
+      - ./sql:/sql:ro
+      - ./data:/data:ro
+      - ./scripts:/scripts:ro
     networks:
       griddbnet:
         ipv4_address: 172.28.0.10
