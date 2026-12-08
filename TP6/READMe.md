@@ -1,8 +1,7 @@
-# TP6 - GridDB - VARIANTE con gs_import (SIN PROBAR)
+# TP6 - GridDB - VARIANTE con gs_import 
 
 Los datos se cargan con la herramienta oficial `gs_import`
 (CSV + JSON de metadatos).
-
 
 | Crear tablas  `gs_import` las crea desde `public.*_properties.json` |
 | Cargar datos `gs_import` lee `public.*.csv` directamente |
@@ -22,7 +21,6 @@ docker exec -u gsadm griddb_server bash /scripts/ejecutar.sh 05_pruebas_limites.
 ```
 
 ## Puntos a verificar (la especificacion no los deja claros)
-1. **El build del Dockerfile**: puede fallar el `git clone`, el Gradle wrapper o la version de Java.
 2. **Clave compuesta**: se declara con `rowKeySet`. La especificacion dice que combinarlo con `rowKeyAssigned` da error, por eso no se usa. Confirmar que la clave `(tipo_dni, nro_dni)` quede aplicada (el `05` prueba una PK duplicada).
 3. **NULL**: `disciplinas` de Nicolas Ibarra esta como cadena vacia `""`. Puede quedar como texto vacio y no como NULL. Verificar con `select nombre from socio where disciplinas is null;` (si no devuelve nada, es cadena vacia).
 4. **TIMESTAMP**: formato `yyyy-MM-dd'T'HH:mm:ss.SSSZ` (ej. `2026-08-03T20:00:00.000+0000`), tomado de la especificacion.
