@@ -8,6 +8,7 @@ USE esq_grupo4;
 -- Personas
 -- -----------------------------------------------------------------------------
 -- Dos casos deliberados que muestran cómo quedó la especialización.
+
 --   Martin Sosa (DNI 30000001) es profesor Y socio a la vez -> solapada.
 --   Carla Ponce (DNI 30000009) no es ni socio ni profesor, solo tutora -> parcial.
 
