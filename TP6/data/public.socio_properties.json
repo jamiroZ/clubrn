@@ -1,0 +1,68 @@
+{
+  "version": "4.0.0",
+  "container": "socio",
+  "containerFile": "public.socio.csv",
+  "containerFileType": "csv",
+  "containerType": "COLLECTION",
+  "columnSet": [
+    {
+      "columnName": "tipo_dni",
+      "type": "STRING",
+      "notNull": true
+    },
+    {
+      "columnName": "nro_dni",
+      "type": "STRING",
+      "notNull": true
+    },
+    {
+      "columnName": "nombre",
+      "type": "STRING",
+      "notNull": true
+    },
+    {
+      "columnName": "apellido",
+      "type": "STRING",
+      "notNull": true
+    },
+    {
+      "columnName": "fecha_nacimiento",
+      "type": "TIMESTAMP",
+      "notNull": true
+    },
+    {
+      "columnName": "es_federado",
+      "type": "BOOLEAN",
+      "notNull": true
+    },
+    {
+      "columnName": "ddj_salud",
+      "type": "BOOLEAN",
+      "notNull": true
+    },
+    {
+      "columnName": "fecha_inscripcion_club",
+      "type": "TIMESTAMP",
+      "notNull": true
+    },
+    {
+      "columnName": "ausencias_consecutivas",
+      "type": "SHORT",
+      "notNull": true
+    },
+    {
+      "columnName": "estado_actual",
+      "type": "STRING",
+      "notNull": false
+    },
+    {
+      "columnName": "disciplinas",
+      "type": "STRING",
+      "notNull": false
+    }
+  ],
+  "rowKeySet": [
+    "tipo_dni",
+    "nro_dni"
+  ]
+}
