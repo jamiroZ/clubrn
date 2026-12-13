@@ -1,0 +1,37 @@
+{
+  "version": "4.0.0",
+  "container": "bench_sesion_ts",
+  "containerFile": "public.bench_sesion_ts.csv",
+  "containerFileType": "csv",
+  "containerType": "TIME_SERIES",
+  "columnSet": [
+    {
+      "columnName": "fecha_hora",
+      "type": "TIMESTAMP",
+      "notNull": true
+    },
+    {
+      "columnName": "disciplina",
+      "type": "STRING",
+      "notNull": true
+    },
+    {
+      "columnName": "categoria",
+      "type": "STRING",
+      "notNull": true
+    },
+    {
+      "columnName": "presentes",
+      "type": "INTEGER",
+      "notNull": true
+    },
+    {
+      "columnName": "ausentes",
+      "type": "INTEGER",
+      "notNull": true
+    }
+  ],
+  "rowKeySet": [
+    "fecha_hora"
+  ]
+}

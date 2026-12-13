@@ -72,11 +72,3 @@ Dado que cada etapa invoca un proceso cliente independiente (`gs_sh` o `gs_impor
 4. **`3b. Carga 10.000 filas (SQL INSERT 1x1)`**
    * **Qué mide:** Tiempo que tarda `gs_sh` en enviar 10.000 sentencias `INSERT INTO bench_sesion_sql VALUES (...);` individuales a través del motor **SQL (`20001`)**.
    Es aproximadamente **8 veces más lento** que la carga en lote NoSQL (`gs_import`), porque cada sentencia SQL individual debe pasar por el parser relacional, planificador y confirmación transaccional fila por fila.
-
-5. **`4a. Consulta rango/AVG (TQL)`**
-   * **Qué mide:** Tiempo de conexión más la ejecución de `SELECT AVG(presentes) WHERE fecha_hora >= ... AND fecha_hora < ...` mediante **TQL** directo sobre el contenedor `TimeSeries` (filtrando un rango de 4 días).
-   
-
-6. **`4b. Consulta rango/AVG (SQL)`**
-   * **Qué mide:** Tiempo de conexión más la ejecución de la consulta equivalente `SELECT count(*), avg(presentes) FROM bench_sesion_sql WHERE fecha_hora >= ... AND fecha_hora < ...` mediante el motor **SQL**.
-   
