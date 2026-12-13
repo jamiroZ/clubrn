@@ -24,7 +24,7 @@ docker exec -u root griddb_server bash -c "mkdir -p /opt/expimp/lib && cp /opt/e
 Ejecutar el script principal del benchmark dentro del contenedor:
 
 ```powershell
-docker exec -u gsadm griddb_server bash /scripts/07_experimento_benchmark.sh
+docker exec -u gsadm griddb_server bash /scripts/benchmark/07_experimento_benchmark.sh
 ```
 
 > **Nota sobre persistencia:** Al finalizar la tercera corrida, el script ejecuta `DROP TABLE IF EXISTS bench_sesion_ts;` y `DROP TABLE IF EXISTS bench_sesion_sql;` para dejar la base de datos limpia y no mezclar los 10.000 registros de prueba con los datos operativos del club.
