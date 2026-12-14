@@ -18,5 +18,7 @@ docker exec -u gsadm griddb_server bash /scripts/ejecutar.sh 03_consultas.sql
 docker exec -u gsadm griddb_server bash /scripts/ejecutar.sh 04_modificaciones.sql
 
 ```
-
-
+## Forma interactiva
+```bash
+docker exec -it griddb_server bash
+```
