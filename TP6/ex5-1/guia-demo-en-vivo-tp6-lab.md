@@ -138,15 +138,3 @@ docker exec -u gsadm griddb_server bash /scripts/ejecutar.sh 03_consultas.sql
 docker exec -u gsadm griddb_server bash /scripts/ejecutar.sh 04_modificaciones.sql
 ```
 
-- Si falla todo, mostrar la grabación del ensayo.
-
-## Antes de la defensa, probar
-- Que showcontainer funcione igual que en la figura del informe.
-- Que el INSERT repetido dé el error de clave primaria (en el informe salió CON_PUT_ROW_OPTION_INVALID).
-- Cuánto tarda todo. Tiene que entrar en 7 a 10 minutos.
-- Grabar un ensayo completo por si falla en vivo.
-
-## 🔗 Relacionado
-- [[enunciado-tp6-lab]]
-- [[informe-tp6-avance-lab]]
-- [[griddb]]
